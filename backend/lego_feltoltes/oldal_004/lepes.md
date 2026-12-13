@@ -1,0 +1,5 @@
+## [&#8678;](../lepes_003.html) Lego figura feltöltés 4.lépés [&#8680;](../lepes_005.html)
+
+Ismét a **server.js** mappában fogunk dolgozni.
+
+Negyedik lépésként kialakítjuk a **try/catch** szerkezetet.

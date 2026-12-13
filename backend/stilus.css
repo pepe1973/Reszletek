@@ -1,0 +1,41 @@
+@import url('./css/valtozok.css');
+@import url('./css/korok-tarto.css');
+
+* {
+    font-family: var(--rubik);
+    /* user-select: none; */
+}
+
+body {
+    font-family: var(--rubik);
+}
+
+#tarto {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    margin: 1em auto;
+    width: 80%;
+
+    h1 {
+        a {
+            color: black;
+            cursor: pointer;
+            text-decoration: none;
+        }
+    }
+
+    ol {
+        list-style-position: inside;
+
+        li {
+            margin-bottom: 1em;
+
+            a {
+                color: blue;
+                cursor: pointer;
+                text-decoration: none;
+            }
+        }
+    }
+}

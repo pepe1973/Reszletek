@@ -1,0 +1,26 @@
+```json
+// package.json
+{
+    "name": "lego_backend",
+    "version": "1.0.0",
+    "description": "Lego projekt szerver oldala",
+    "main": "server.js",
+    "scripts": {
+        "dev": "nodemon server.js",
+        "start": "node server.js"
+    },
+    "keywords": ["express", "mongoose"],
+    "author": "13/a",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "cors": "^2.8.6",
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "mongoose": "^9.13.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    }
+}
+```

@@ -1,0 +1,27 @@
+```js
+// server.js
+const dotenv = require('dotenv');
+dotenv.config();
+
+const express = require('express');
+const app = express();
+
+const dbConnect = require('./utils/dbConnection.js');
+const PORT = process.env.PORT || 3600;
+
+dbConnect()
+    .then(() => {
+        console.log('Sikeres adatbáziscsatlakozás!');
+        app.listen(PORT, () => {
+            console.log(`http://localhost:${PORT}/api`);
+        });
+    })
+    .catch((error) => {
+        console.error(`Kezdési hiba: ${error.message}`);
+    });
+
+// POST - új Lego figura létrehozása
+const LegoFigureModel = require('./models/LegoFigureModel.js');
+
+app.use(express.json());
+```
