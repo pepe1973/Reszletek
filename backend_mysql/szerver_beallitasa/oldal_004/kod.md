@@ -1,0 +1,16 @@
+```js
+// server.js
+const dotenv = require('dotenv');
+dotenv.config();
+
+const express = require('express');
+const app = express();
+
+const pool = require('./utils/dbConnection.js');
+
+const PORT = process.env.PORT || 3600;
+
+app.listen(PORT, () => {
+    console.log(`http://localhost:${PORT}/api`);
+});
+```

@@ -1,0 +1,6 @@
+```text
+// .gitignore
+node_modules
+.env
+rest.http
+```
