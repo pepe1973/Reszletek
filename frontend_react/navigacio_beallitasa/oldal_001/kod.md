@@ -21,4 +21,17 @@ Navbar.css
         color: blue;
     }
 }
+
+@media screen and (max-width: 800px) {
+    .navbar-kontener {
+        background-color: green;
+
+        a.active {
+            color: green;
+        }
+    }
+}
 ```
+
+![kep_002.png](../kepek/kep_002.png) <br />
+![kep_003.png](../kepek/kep_003.png) <br />

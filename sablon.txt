@@ -1,0 +1,5 @@
+Rövid magyarázat a kódhoz. Rövid magyarázat a save() függvényről.
+await newLegoFigure.save();
+
+Rövid magyarázat a kódhoz.
+await newLegoFigure.save();
