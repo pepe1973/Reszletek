@@ -1,4 +1,4 @@
-Nyissuk meg a **Visual Studio 2022**-t és hozzunklétre egy új projektet:
+Nyissuk meg a **Visual Studio 2022**-t és hozzunk létre egy új projektet:
 
 ![kep_001.png](../kepek/kep_001.png) <br />
 
